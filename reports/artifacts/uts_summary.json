@@ -1,0 +1,52 @@
+{
+  "train_rows": 79455,
+  "test_rows": 19885,
+  "train_positive": 9052,
+  "test_positive": 2262,
+  "metrics": {
+    "accuracy": 0.8861956248428464,
+    "precision_weighted": 0.8430868492046738,
+    "recall_weighted": 0.8861956248428464,
+    "f1_weighted": 0.8367251858534683,
+    "roc_auc": 0.663454445458077,
+    "pr_auc": 0.21683226158553645,
+    "tn": 17580,
+    "fp": 43,
+    "fn": 2220,
+    "tp": 42,
+    "precision_positive": 0.49411764705882355,
+    "recall_positive": 0.01856763925729443,
+    "specificity": 0.9975600068092834,
+    "positive_rate_test": 0.1137540859944682,
+    "train_rows": 79455,
+    "test_rows": 19885,
+    "train_time_runs_sec": [
+      32.43847509999978,
+      23.464487100000042,
+      21.18340680000074
+    ],
+    "train_time_mean_sec": 25.69545633333352,
+    "train_time_std_sec": 5.9499628905961455,
+    "environment": "Windows local",
+    "colab": false,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.2",
+    "pyspark": "4.3.0",
+    "java": "23.0.1",
+    "cores": 24,
+    "spark_master": "local[*]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8
+  },
+  "figures": [
+    "01_target_distribution.png",
+    "02_missing_values.png",
+    "03_readmission_by_age.png",
+    "04_length_of_stay.png",
+    "05_confusion_matrix.png",
+    "06_training_times.png",
+    "eda_01_02.png",
+    "eda_03_04.png",
+    "result_05_06.png"
+  ]
+}

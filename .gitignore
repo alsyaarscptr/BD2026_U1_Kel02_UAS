@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+*.crc
+RESUME_NEXT_SESSION.md

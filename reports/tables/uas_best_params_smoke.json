@@ -1,0 +1,18 @@
+{
+  "LogisticRegression": {
+    "elasticNetParam": 0.0,
+    "regParam": 0.01
+  },
+  "DecisionTreeClassifier": {
+    "maxDepth": 5,
+    "minInstancesPerNode": 20
+  },
+  "RandomForestClassifier": {
+    "maxDepth": 5,
+    "numTrees": 20
+  },
+  "GBTClassifier": {
+    "maxDepth": 3,
+    "maxIter": 10
+  }
+}

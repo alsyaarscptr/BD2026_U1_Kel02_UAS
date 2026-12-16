@@ -1,0 +1,8 @@
+check,value,status
+Jumlah baris,101766,PASS
+Jumlah kolom,50,PASS
+encounter_id unik,101766,PASS
+Duplikat baris penuh,0,PASS
+Nilai readmitted valid,0,PASS
+time_in_hospital 1-14,0,PASS
+gender valid,3,FAIL

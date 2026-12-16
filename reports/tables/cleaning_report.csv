@@ -1,0 +1,6 @@
+stage,rows,removed,reason
+Data mentah,101766,0,awal
+Drop kolom missing tinggi/konstan,101766,0,hanya kolom
+Deduplikasi encounter_id,101766,0,duplikat
+Exclude expired/hospice/invalid,99340,2426,lihat tabel quarantine
+Silver siap model,99340,0,final
